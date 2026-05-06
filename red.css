@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #ffe6e6, white);
+    animation: fadeIn 1s;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    position: relative;
+    justify-content: space-between;
+    background: red;
+    color: white;
+    padding: 20px;
+}
+
+.photo {
+    width: 130px;
+    border-radius: 50%;
+}
+
+button {
+    margin: 5px;
+    padding: 8px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    border-left: 4px solid red;
+    animation: slideUp 0.5s;
+}
+
+.skills li {
+    display: inline-block;
+    background: #ffcccc;
+    margin: 5px;
+    padding: 5px;
+}
+
+.hidden {
+    display: none;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+@keyframes slideUp {
+    from {transform:translateY(20px); opacity:0;}
+    to {transform:translateY(0); opacity:1;}
+}

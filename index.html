@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Moje CV</title>
+    <link id="themeStyle" rel="stylesheet" href="red.css">
+</head>
+<body>
+
+<div class="container">
+
+<header class="header">
+    <div>
+        <h1>Andrii Umanets</h1>
+        <p>Numer albumu:76865</p>
+        <p>Rok urodzenia: 2007</p>
+        <p>Email: aumanet3@stu.vistula.edu.pl</p>
+        <p>Telefon:795 715 679</p>
+        <p>GitHub: <a href="#">https://github.com/Andrii76865/projekt_cv_-7</a></p>
+    </div>
+
+    <img src="photo.jpg" class="photo">
+</header>
+
+<div class="buttons">
+    <button id="themeBtn">Zmień motyw</button>
+    <button id="toggleBtn">Ukryj/Pokaż Projekty</button>
+</div>
+
+<section>
+    <h2>O mnie</h2>
+    <p>Jestem początkującym frontend developerem.</p>
+</section>
+
+<section>
+    <h2>Doświadczenie</h2>
+    <p>Pracowałem jako sprzedawca.</p>
+</section>
+
+<section id="projekty">
+    <h2>Projekty</h2>
+
+    <input type="text" id="newProjekt" placeholder="Nowy projekt">
+    <button id="addProjektBtn">Dodaj</button>
+
+    <ul id="projektyList"></ul>
+</section>
+
+<section>
+    <h2>Umiejętności</h2>
+    <ul class="skills"></ul>
+</section>
+
+<section>
+    <h2>Kontakt</h2>
+
+    <form id="contactForm">
+        <input type="text" id="imie" placeholder="Imię">
+        <input type="text" id="nazwisko" placeholder="Nazwisko">
+        <input type="email" id="email" placeholder="Adres e-mail">
+        <textarea id="wiadomosc" placeholder="Wiadomość"></textarea>
+
+        <button type="submit">Wyślij</button>
+        <p id="errorMsg"></p>
+    </form>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>

@@ -1,0 +1,58 @@
+bbody {
+    margin: 0;
+    font-family: Verdana;
+    background: linear-gradient(to right, #e6ffe6, white);
+    animation: fadeIn 1s;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: green;
+    color: white;
+    padding: 20px;
+}
+
+.photo {
+    width: 130px;
+    border-radius: 50%;
+}
+
+button {
+    margin: 5px;
+    padding: 8px;
+    background: green;
+    color: white;
+    border: none;
+}
+
+section {
+    background: #f0fff0;
+    margin: 10px;
+    padding: 10px;
+    border: 2px dashed green;
+    animation: slideUp 0.5s;
+}
+
+.skills li {
+    display: inline-block;
+    background: #ccffcc;
+    margin: 5px;
+    padding: 5px;
+}
+
+.hidden {
+    display: none;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
